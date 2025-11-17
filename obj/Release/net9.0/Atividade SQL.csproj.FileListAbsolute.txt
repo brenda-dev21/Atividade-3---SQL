@@ -1,0 +1,7 @@
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\Atividade SQL.csproj.AssemblyReference.cache
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\rpswa.dswa.cache.json
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\Atividade SQL.GeneratedMSBuildEditorConfig.editorconfig
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\Atividade SQL.AssemblyInfoInputs.cache
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\Atividade SQL.AssemblyInfo.cs
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\Atividade SQL.csproj.CoreCompileInputs.cache
+E:\brenda-curso\BACKEND\STP3\Atividade SQL\obj\Release\net9.0\Atividade SQL.MvcApplicationPartsAssemblyInfo.cache
